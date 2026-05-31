@@ -1,16 +1,39 @@
-## Hi there 👋
+<div align="center">
+  
+# 👋 Hi, I'm Kommoju Pranathi 
+>  currently pursing Btech in Ramachandra clg of engineering
+> 💻 Full Stack Developer (MEAN/MERN) at MedSquire Technologies    
+> 🚀 Passionate about building scalable and user-friendly web applications  
 
-<!--
-**kommojuPranathi/kommojuPranathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+</div>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 💫 About Me
+
+- Full Stack Developer enthusiast currently undergoing professional training at MedSquire Technologies  
+- Focused on building real-world applications using Angular and Node.js  
+- Continuously learning and improving problem-solving and development skills    
+
+---
+
+## 🧠 Tech Stack  
+
+**Frontend:** HTML5 | CSS3 | JavaScript (ES6) | TypeScript | Angular | React  
+**Backend:** Node.js | Express.js | .NET Core (Learning)  
+**Database:** MongoDB | MySQL  
+**Tools & Platforms:** Git | GitHub | VS Code | Postman | Vercel | dbdiagram.io   
+**Concepts:** REST APIs | API Integration | Agile  
+
+---
+
+
+
+
+### 📫 Connect with Me  
+
+[![LinkedIn](www.linkedin.com/in/kommoju-pranathi)  [![GitHub](https://github.com/kommojuPranathi)  [![Gmail]()](mailto:kommoju.pranathi@gmail.com)
+
+---
+
+⭐ *“Code. Learn. Build. Repeat.”* ⭐
